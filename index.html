@@ -9,36 +9,331 @@
       content="Privacy Policy for the EduX mobile application (com.edzul.edux) on Android and iOS."
     />
     <style>
-      :root {
-        --bg: #f7f8fb;
-        --surface: #ffffff;
-        --text: #18202c;
-        --muted: #526072;
-        --border: #dfe5ee;
-        --accent: #1d4ed8;
-        --accent-soft: #eff4ff;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0f141c;
-          --surface: #161d28;
-          --text: #e9eef6;
-          --muted: #9fb0c5;
-          --border: #2a3444;
-          --accent: #60a5fa;
-          --accent-soft: #1c2940;
-        }
-      }
       * {
         box-sizing: border-box;
       }
+
+      html,
       body {
         margin: 0;
-        background: var(--bg);
-        color: var(--text);
+        padding: 0;
+        background-color: #f7f8fb;
+        color: #18202c;
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         line-height: 1.65;
       }
+
       .wrap {
         max-width: 820px;
         margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+
+      .card {
+        background-color: #ffffff;
+        color: #18202c;
+        border: 1px solid #dfe5ee;
+        border-radius: 14px;
+        padding: 36px 32px;
+      }
+
+      @media (max-width: 600px) {
+        .card {
+          padding: 24px 20px;
+        }
+      }
+
+      .header {
+        border-bottom: 1px solid #dfe5ee;
+        padding-bottom: 20px;
+        margin-bottom: 28px;
+      }
+
+      .badge {
+        display: inline-block;
+        background-color: #eff4ff;
+        color: #1d4ed8;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 1.9rem;
+        line-height: 1.25;
+        color: #18202c;
+      }
+
+      .meta {
+        margin: 0;
+        color: #526072;
+        font-size: 0.92rem;
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 1.2rem;
+        line-height: 1.35;
+        color: #18202c;
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: #18202c;
+      }
+
+      ul {
+        margin: 0 0 14px;
+        padding-left: 22px;
+      }
+
+      li {
+        margin-bottom: 6px;
+        color: #18202c;
+      }
+
+      a {
+        color: #1d4ed8;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .summary {
+        background-color: #eff4ff;
+        color: #18202c;
+        border-left: 4px solid #1d4ed8;
+        border-radius: 8px;
+        padding: 14px 16px;
+        margin: 20px 0 24px;
+        font-size: 0.95rem;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 18px;
+        font-size: 0.93rem;
+      }
+
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        border: 1px solid #dfe5ee;
+        padding: 10px 12px;
+        color: #18202c;
+      }
+
+      th {
+        background-color: #f7f8fb;
+        font-weight: 600;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em;
+        background-color: #f1f4f9;
+        color: #18202c;
+        padding: 2px 5px;
+        border-radius: 4px;
+      }
+
+      .footer {
+        margin-top: 24px;
+        text-align: center;
+        color: #526072;
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <div class="header">
+          <span class="badge">EduX Mobile App</span>
+          <h1>Privacy Policy</h1>
+          <p class="meta">
+            <strong>App:</strong> EduX (<code>com.edzul.edux</code>) &nbsp;|&nbsp;
+            <strong>Operator:</strong> Edzul &nbsp;|&nbsp;
+            <strong>Last updated:</strong> December 21, 2026
+          </p>
+        </div>
+
+        <div class="summary">
+          <strong>Overview:</strong> EduX is a mobile app shell for Android and iOS that connects parents,
+          teachers, drivers, and hostel wardens to their school&rsquo;s EduX portal. We do not sell personal
+          information and do not serve third-party ads. Your school manages the account and student records
+          hosted on its portal.
+        </div>
+
+        <h2>1. Who This Policy Applies To</h2>
+        <p>
+          This Privacy Policy explains how <strong>Edzul</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or
+          &ldquo;our&rdquo;) handles information when you use the <strong>EduX</strong> mobile application
+          (Android package and iOS bundle ID: <code>com.edzul.edux</code>) and its school-finder landing page
+          at <a href="https://app.eduxsol.com/open">https://app.eduxsol.com/open</a>.
+        </p>
+        <p>
+          Each participating school operates its own portal domain (for example,
+          <code>school.eduxsol.com</code> or a custom domain configured by the school). For student, parent,
+          and staff records managed inside a school&rsquo;s portal, your school is the primary data
+          controller and we act as a service provider processing data on the school&rsquo;s behalf.
+        </p>
+
+        <h2>2. Information the App Handles</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>What Is Handled</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Selected School Domain</td>
+              <td>The school portal host you enter or open via a school link (stored locally on your device).</td>
+              <td>To launch your school&rsquo;s portal directly on future app opens.</td>
+            </tr>
+            <tr>
+              <td>Install &amp; Deep Links</td>
+              <td>
+                On Android, the Google Play Install Referrer (<code>domain=...</code>) when no school is saved
+                yet. On Android and iOS, links opened via <code>https://app.eduxsol.com/open</code>.
+              </td>
+              <td>To pre-fill or open the school domain sent by your school.</td>
+            </tr>
+            <tr>
+              <td>Session Cookies &amp; Web Storage</td>
+              <td>First-party authentication cookies (such as <code>auth_token</code>) and site storage inside the app WebView.</td>
+              <td>To keep you signed in to your school portal. Cleared when you select <strong>Change school</strong>.</td>
+            </tr>
+            <tr>
+              <td>App Identifier</td>
+              <td>A user-agent suffix (<code>EduXApp</code>) sent with portal requests.</td>
+              <td>To let the school portal display the in-app <strong>Change school</strong> navigation bar.</td>
+            </tr>
+            <tr>
+              <td>School Portal Data</td>
+              <td>
+                Account credentials, contact details, role information (parent, teacher, driver, or hostel
+                warden), attendance, academic updates, notices, or other records submitted on your
+                school&rsquo;s portal.
+              </td>
+              <td>To provide the school management services authorized by your institution.</td>
+            </tr>
+            <tr>
+              <td>Basic Technical Logs</td>
+              <td>Standard HTTPS request metadata (such as IP address, browser/app version, and timestamps) processed by hosting servers.</td>
+              <td>Security, uptime, fraud prevention, and troubleshooting.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>3. Device Permissions</h2>
+        <p>
+          The EduX mobile app shell requests only <strong>Internet access</strong>
+          (<code>android.permission.INTERNET</code> on Android) so it can look up and load your school&rsquo;s
+          portal. The app shell does <strong>not</strong> declare or request background location, contacts,
+          call logs, SMS, microphone, or advertising ID permissions.
+        </p>
+        <p>
+          If a specific school portal feature ever requires a browser-level permission (such as foreground
+          location for a driver screen while the app is open, or file upload via your device&rsquo;s file
+          picker), the operating system will prompt you for permission at that time and you can decline or
+          revoke it in your device settings.
+        </p>
+
+        <h2>4. How We Use Information</h2>
+        <ul>
+          <li>Match the school domain you enter and display your school&rsquo;s name and logo.</li>
+          <li>Load your school&rsquo;s portal securely inside the app.</li>
+          <li>Maintain your login session on your chosen school domain.</li>
+          <li>Allow you to switch schools by clearing your saved host, cookies, and web storage.</li>
+          <li>Operate, secure, and maintain the reliability of the EduX platform.</li>
+        </ul>
+
+        <h2>5. Data Sharing &amp; Third Parties</h2>
+        <p>We do not sell, rent, or trade personal information, and we do not use third-party advertising SDKs.</p>
+        <p>Information is shared only in the following limited circumstances:</p>
+        <ul>
+          <li><strong>Your School:</strong> Authorized administrators and staff at your school manage the data inside your school&rsquo;s portal.</li>
+          <li><strong>Hosting &amp; Infrastructure Providers:</strong> Trusted service providers that host the EduX app landing page and school portals (for example, cloud hosting over HTTPS).</li>
+          <li><strong>App Stores:</strong> Google Play and Apple App Store services used to distribute the app and deliver Android install-referrer links.</li>
+          <li><strong>Legal Compliance:</strong> When required by applicable law, court order, or valid legal process, or to protect the safety and security of users and the service.</li>
+        </ul>
+
+        <h2>6. Children&rsquo;s Privacy</h2>
+        <p>
+          EduX is intended for use by authorized adults (parents, guardians, teachers, drivers, and hostel
+          wardens) associated with a participating school. Student records displayed within a school&rsquo;s
+          portal are managed directly by the school under its authority and applicable consent processes. If
+          you believe a child&rsquo;s information has been handled improperly, please contact both your school
+          and us using the details below.
+        </p>
+
+        <h2>7. Data Security</h2>
+        <p>
+          Release builds of EduX load school portals over encrypted <strong>HTTPS</strong> connections.
+          Authentication cookies stay first-party to your school&rsquo;s domain inside the app WebView, and
+          public school lookup requests return only the school name, logo, host, and origin. No method of
+          electronic transmission or storage is completely secure, so please keep your login credentials
+          confidential and sign out on shared devices.
+        </p>
+
+        <h2>8. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li>
+            <strong>On Your Device:</strong> You can clear the saved school domain, session cookies, and web
+            storage at any time by tapping <strong>Change school</strong> in the app, clearing the app&rsquo;s
+            storage in your device settings, or uninstalling EduX.
+          </li>
+          <li>
+            <strong>On Your School&rsquo;s Portal:</strong> Account and school records are retained according
+            to your school&rsquo;s policies and legal obligations. To request access, correction, or deletion
+            of your portal account or personal data, please contact your school administrator or email us at
+            <a href="mailto:info@edzul.com">info@edzul.com</a> with your name, registered email/phone, and
+            school domain. We will coordinate with your school and respond within a reasonable timeframe.
+          </li>
+        </ul>
+
+        <h2>9. Your Rights</h2>
+        <p>
+          Depending on your jurisdiction, you may have the right to request access to, correction of,
+          deletion of, or restriction of your personal data, and to withdraw consent where processing relies
+          on consent. Please contact your school or reach out to us at
+          <a href="mailto:info@edzul.com">info@edzul.com</a>.
+        </p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy when the app adds new features (such as push notifications or
+          optional location features) or to reflect legal and operational changes. Updated versions will be
+          posted at this URL with a revised &ldquo;Last updated&rdquo; date.
+        </p>
+
+        <h2>11. Contact Us</h2>
+        <p>
+          If you have questions or requests regarding this Privacy Policy or the EduX mobile app, contact:
+        </p>
+        <p>
+          <strong>Edzul</strong><br />
+          Email: <a href="mailto:info@edzul.com">info@edzul.com</a><br />
+          Website: <a href="https://eduxsol.com">https://eduxsol.com</a><br />
+          App Landing Page: <a href="https://app.eduxsol.com/open">https://app.eduxsol.com/open</a>
+        </p>
+      </div>
+
+      <div class="footer">
+        &copy; 2026 Edzul &middot; EduX (<code>com.edzul.edux</code>)
+      </div>
+    </div>
+  </body>
+</html>
